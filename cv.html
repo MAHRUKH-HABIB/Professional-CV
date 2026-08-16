@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+        }
+        
+        .bg {
+            background-color: rgb(255, 255, 255);
+        }
+
+        .container {
+            width: 1000px;
+            height: auto;
+            padding: 5px 15px 5px 5px;
+            display: block;
+            justify-content: center;
+            align-items: center;
+            margin: 20px 10px 10px 10px;
+        }
+        .header {
+            width: 100%;
+            border: 2px solid grey;
+            background-color: rgba(148, 169, 187, 0.826);
+            border-left: 5px solid #34495e;
+            border-bottom: 1px solid #d5d5d5;
+        }
+        .header h1 {
+            color: #1b2630;
+            letter-spacing: 1px;
+        }
+        .headings {
+            padding-top: 12px;
+            text-align: center;
+        }
+        .text,
+        .phone,
+        .email {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            gap: 10px;
+        }
+        .phone {
+            gap: 10px;
+            margin-right: 80px;
+        }
+        .email {
+            gap: 10px;
+        }
+        .profilesummary {
+            width: 100%;
+            height: auto;
+            margin-top: 7px;
+            padding: 2px 30px 0px 15px;
+            word-break: break-all;
+            border: 2px solid grey;
+            border-left: 5px solid #34495e;
+            border-bottom: 1px solid #d5d5d5;
+        }
+        .education {
+            width: 100%;
+            height: auto;
+            margin-top: 7px;
+            padding: 2px 15px 15px 15px;
+            border: 2px solid grey;
+            border-left: 5px solid #34495e;
+            border-bottom: 1px solid #d5d5d5;
+        }
+        .projects {
+            width: 100%;
+            height: auto;
+            margin-top: 7px;
+            padding: 2px 15px 5px 15px;
+            border: 2px solid grey;
+            border-left: 5px solid #34495e;
+            border-bottom: 1px solid #d5d5d5;
+        }
+        .Profiles {
+            width: 100%;
+            height: auto;
+            margin-top: 7px;
+            padding: 2px 15px 5px 15px;
+            border: 2px solid grey;
+            border-left: 5px solid #34495e;
+            border-bottom: 1px solid #d5d5d5;
+        }
+
+        .skills {
+            width: 100%;
+            height: auto;
+            background-color: white;
+            margin-top: 7px;
+            padding: 2px 15px 5px 15px;
+            border: 2px solid grey;
+            border-left: 5px solid #34495e;
+            border-bottom: 1px solid #d5d5d5;
+        }
+        .parallel {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+        progress {
+            width: 150px;
+            height: 10px;
+            appearance: none;
+            -webkit-appearance: none;
+        }
+        progress::-webkit-progress-bar {
+            background-color: #e0e0e0;
+            border-radius: 10px;
+        }
+        progress::-webkit-progress-value {
+            background-color: #7f8388;
+            border-radius: 10px;
+        }
+
+        .profile-link {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 8px;
+            line-height: 40px;
+        }
+
+        .profile-link h4 {
+            margin: 0;
+        }
+        .skills ul li {
+            line-height: 25px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="headings">
+                <h1>Applying <Form:post></Form:post></h1>
+                <H3>------</H3>
+                <h3> Student</h3>
+                <div class="text">
+                    <div class="phone">
+                        <h4>Phone :</h4>-------------
+                    </div>
+                    <div class="email">
+                        <h4>Email :</h4>-------------@gmail.com
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="profilesummary bg">
+            <h1>Profile Summary</h1>
+            <p> Student at the University of ----- with a strong interest in project
+                coordination, organization, and team collaboration. Experienced in working on academic and personal
+                projects, with the ability to manage tasks, meet deadlines, and communicate effectively. Possess a
+                technical background in web development and software projects, with a strong willingness to learn and
+                contribute in a professional environment.
+
+            </p>
+        </div>
+        <div class="education bg">
+            <h1>
+                Education
+            </h1>
+            <p>-----</p>
+            <p>University Of ----</p>
+            <span>202--202-</span>
+        </div>
+
+        <div class="projects bg">
+            <h1>Projects</h1>
+            <h3>-----</h3>
+            <p>
+                ------
+            </p>
+
+            <h3>-----</h3>
+            <p>
+                -------
+            </p>
+            <h3>----</h3>
+            <p>
+               --------
+            </p>
+            <h3>----</h3>
+            <p>
+                ------
+            </p>
+        </div>
+
+        <div class="parallel bg">
+            <div class="skills">
+                <h1>Skills</h1>
+                <ul>
+                    <li>HTML</li>
+                    <progress value="100"></progress>
+                    <li>CSS</li>
+                    <progress value="100"></progress>
+                    <li>JavaScript</li>
+                    <progress value="50" max="100"></progress>
+                    <li>Python</li>
+                    <progress value="50" max="100"></progress>
+                    <li>Java</li>
+                    <progress value="50" max="100"></progress>
+                </ul>
+            </div>
+            <div class="Profiles bg">
+                <h1>Profiles</h1>
+                <div class="profile-link">
+                    <h4>LinkedIn : </h4><a
+                        href="">-----b@LinkedIn</a>
+                </div>
+                <div class="profile-link">
+                    <h4>GitHub : </h4><a href="">---@github</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</body>
+
+</html>
